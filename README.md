@@ -17,6 +17,7 @@ rag/
 │   │   ├─ 2026_국민취업지원제도_참여자수첩.pdf             (git 제외)
 │   │   └─ 한국산업인력공단_NCS_능력단위별_훈련정보_20241024.csv (git 제외)
 │   └─ processed/     파싱·전처리 결과 (노트북 실행 시 생성)
+├─ originals/         수정 전 원본 보관 (README.md에 변경 내역)
 ├─ main.py            uv 기본 엔트리 파일
 ├─ pyproject.toml     프로젝트 의존성 (uv)
 └─ .env               API 키 (git에 올리지 않음)
