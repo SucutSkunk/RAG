@@ -13,9 +13,9 @@ wheels/
 .env
 
 # Large raw data (keep locally; too big for git)
-data/raw/2026_국민취업지원제도_참여자수첩.pdf
-data/raw/한국산업인력공단_NCS_능력단위별_훈련정보_20241024.csv
+2026_국민취업지원제도_참여자수첩.pdf
+한국산업인력공단_NCS_능력단위별_훈련정보_20241024.csv
 
 # 개인 작업 파일
-practice.ipynb
+practice*.ipynb
 
